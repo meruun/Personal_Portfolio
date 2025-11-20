@@ -7,6 +7,7 @@
     text-decoration: none;
     border: none;
     outline: none;
+    font-size: 0.75vh;
     scroll-behavior: smooth;
     font-family:"Poppins", sans-serif;
 }
@@ -844,4 +845,5 @@ footer{
     .home-img img {
         width: 230px;
     }
+
 }
